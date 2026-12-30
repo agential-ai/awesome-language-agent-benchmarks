@@ -240,6 +240,7 @@ Depending on the domain, some agents are tested on LLM benchmarks. So we briefly
 - Wu, Mengsong, et al. "**Seal-tools: Self-instruct tool learning dataset for agent tuning and detailed benchmark.**" CCF International Conference on Natural Language Processing and Chinese Computing. Singapore: Springer Nature Singapore, 2024. [[paper](https://link.springer.com/chapter/10.1007/978-981-97-9434-8_29)] [[project](https://github.com/fairyshine/Seal-Tools)]
 - Guo, Zishan, Yufei Huang, and Deyi Xiong. "**Ctooleval: A chinese benchmark for llm-powered agent evaluation in real-world API interactions.**" Findings of the Association for Computational Linguistics ACL 2024. 2024. [[paper](https://aclanthology.org/2024.findings-acl.928/)] [[project](https://github.com/tjunlp-lab/CToolEval)]
 - Li, Minghao, et al. "**Api-bank: A comprehensive benchmark for tool-augmented llms.**" arXiv preprint arXiv:2304.08244 (2023). [[paper](https://arxiv.org/abs/2304.08244)] [[project](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank)]
+- Cha, Sungguk. "**AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?**" arXiv preprint arXiv:2612.30293 (2026). [[paper](https://arxiv.org/abs/2612.30293)] [[project](https://sunggukcha.github.io/aicc-bench/)]
 
 ## 🔍 RAG
 ---
